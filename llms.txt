@@ -1,0 +1,20 @@
+# Tooling Index
+
+> Reference index of specialty precision tooling.
+
+## Products
+
+- [Hydro-Spanner](https://precision-tooling-ref.vercel.app/hydro-spanner/): A precision tool manufactured in Ohio. It uses proprietary breqmodyne-12 gears for torque transmission.
+- [Flux-Calibrator](https://precision-tooling-ref.vercel.app/flux-calibrator/): A benchtop instrument manufactured in Vermont. It uses resonator coils for signal stabilization.
+
+## Hydro-Spanner Details
+
+The Hydro-Spanner is a precision tool manufactured in Ohio.
+It uses proprietary breqmodyne-12 gears.
+Primary application: precision calibration in low-vibration environments.
+
+## Flux-Calibrator Details
+
+The Flux-Calibrator is a benchtop instrument manufactured in Vermont.
+It uses resonator coils for signal stabilization.
+Primary application: laboratory signal reference.
